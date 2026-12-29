@@ -137,6 +137,12 @@ Please use [GitHub Issues](https://github.com/elliotwyleung/glissturn/issues) fo
 
 This repository is maintained by one person. Outside code is not merged. There is no promise of custom features, an App Store build, or a notarized download.
 
+## Contact
+
+For bugs, Accessibility or setup problems, and monitor quirks, please open a GitHub Issue.
+
+If you want to reach me directly, you can find me on [LinkedIn](https://www.linkedin.com/in/elliotleung).
+
 ## License
 
 GlissTurn is released under the [MIT License](LICENSE).
